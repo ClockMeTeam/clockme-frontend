@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Deandra%20Tissa/Documents/Deol%20Only/Deandra%20Punya/all%20nextjs%20project/clockme/src/app/dashboard/page.js"],"sourcesContent":["import { useRouter } from \"next/navigation\";\r\n\r\nexport default function Dashboard() {\r\n    return(\r\n        <>\r\n            <h1>Dashboard ClockMe</h1>\r\n            <LogoutButton/>\r\n        </>\r\n    )\r\n}\r\n\r\nfunction LogoutButton() {\r\n    const router = useRouter();\r\n    function handleLogout() {\r\n        router.push(\"/login\");\r\n    }\r\n\r\n    return (\r\n        <>\r\n            <button onClick={handleLogout}>Logout</button>\r\n        </>\r\n    )\r\n}"],"names":[],"mappings":";;;;AAAA;AAAA;;;AAEe,SAAS;IACpB,qBACI;;0BACI,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;;;;;;;AAGb;AAEA,SAAS;IACL,MAAM,SAAS,CAAA,GAAA,qLAAA,CAAA,YAAS,AAAD;IACvB,SAAS;QACL,OAAO,IAAI,CAAC;IAChB;IAEA,qBACI;kBACI,cAAA,8OAAC;YAAO,SAAS;sBAAc;;;;;;;AAG3C","debugId":null}}]
+}

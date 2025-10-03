@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 5, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Deandra%20Tissa/Desktop/clockme-frontend/src/app/main/dashboard/page.js"],"sourcesContent":["\"use client\";\r\n\r\nimport { useRouter } from \"next/navigation\";\r\nimport { useEffect, useState } from 'react';\r\n\r\nexport default function Dashboard() {\r\n\r\n    useEffect( () => {document.title = \"Home | ClockMe\";}, [] );\r\n\r\n    return(\r\n        <>\r\n            <h1>Good Morning, </h1>\r\n            <LogoutButton/>\r\n        </>\r\n    )\r\n}\r\n\r\nfunction LogoutButton() {\r\n    const router = useRouter();\r\n    function handleLogout() {\r\n        router.push(\"/login\");\r\n    }\r\n\r\n    return (\r\n        <>\r\n            <button onClick={handleLogout}>Logout</button>\r\n        </>\r\n    )\r\n}"],"names":[],"mappings":";;;;AAEA;AACA;AAHA;;;;AAKe,SAAS;IAEpB,CAAA,GAAA,qMAAA,CAAA,YAAS,AAAD,EAAG;QAAO,SAAS,KAAK,GAAG;IAAiB,GAAG,EAAE;IAEzD,qBACI;;0BACI,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;;;;;;;AAGb;AAEA,SAAS;IACL,MAAM,SAAS,CAAA,GAAA,kIAAA,CAAA,YAAS,AAAD;IACvB,SAAS;QACL,OAAO,IAAI,CAAC;IAChB;IAEA,qBACI;kBACI,cAAA,8OAAC;YAAO,SAAS;sBAAc;;;;;;;AAG3C","debugId":null}},
+    {"offset": {"line": 57, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Deandra%20Tissa/Desktop/clockme-frontend/node_modules/next/navigation.js"],"sourcesContent":["module.exports = require('./dist/client/components/navigation')\n"],"names":[],"mappings":"AAAA,OAAO,OAAO","ignoreList":[0],"debugId":null}}]
+}

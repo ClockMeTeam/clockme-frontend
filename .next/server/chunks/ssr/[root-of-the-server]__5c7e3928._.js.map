@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Deandra%20Tissa/Documents/Deol%20Only/Deandra%20Punya/all%20nextjs%20project/clockme/src/app/login/page.js"],"sourcesContent":["export default function Login() {\r\n    return (\r\n        <>\r\n            <h1>ClockMe</h1>\r\n            <LoginButton/>\r\n            <SignUpButton/>\r\n        </>\r\n    )\r\n}\r\n\r\nfunction LoginButton() {\r\n    function handleLogin() {\r\n\r\n    }\r\n\r\n    return (\r\n        <>\r\n            <button onClick={LoginButton}>Login</button>\r\n        </>\r\n    )\r\n}\r\n\r\nfunction SignUpButton() {\r\n\r\n}\r\n\r\n"],"names":[],"mappings":";;;;;AAAe,SAAS;IACpB,qBACI;;0BACI,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;;;;;0BACD,8OAAC;;;;;;;AAGb;AAEA,SAAS;IACL,SAAS,eAET;IAEA,qBACI;kBACI,cAAA,8OAAC;YAAO,SAAS;sBAAa;;;;;;;AAG1C;AAEA,SAAS,gBAET","debugId":null}}]
+}
